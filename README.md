@@ -6,4 +6,4 @@ Yunnie - Tsu ( Character used )
 <details><summary> <br> BYI / BASIC INFO </summary>  
 <br><p align="center"> Style . Kuroaka . Xingyun Lover
   <br>I give up trying to make this look pretty. fuck you github i hate you.
-<br> [Straw](https://casyucee.straw.page)
+<br> https://casyucee.straw.page
